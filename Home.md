@@ -18,8 +18,8 @@ Welcome to the Project01-C-User-Event-Collector wiki!
 
 
 ## 📚 Backlog
- [🕸 Web]()
- [🍎 iOS](https://docs.google.com/spreadsheets/d/18gTetcCWN4vcQRitDkE8Q1NUq1lEKIH1c_oXB7DhUqg/edit#gid=2059341625)
+- [🕸 Web]()
+- [🍎 iOS](https://docs.google.com/spreadsheets/d/18gTetcCWN4vcQRitDkE8Q1NUq1lEKIH1c_oXB7DhUqg/edit#gid=2059341625)
 
 ## Members
 | 🕸 Web                                                        | 🕸 Web                                                        | 🕸 Web                                                        | 🍎 iOS                                                        | 🍎 iOS                                                        |
