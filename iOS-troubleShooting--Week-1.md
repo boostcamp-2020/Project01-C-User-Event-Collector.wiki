@@ -39,4 +39,4 @@ excluded:
 
 #### SwiftUI vs Storyboard
 - swift로 디자인 패턴을 구현하다 보면 테스트하기에 가장 유용한 디자인 패턴이 MVVM입니다 여기선 ViewModel과 View를 바인딩 해주어야는데 여기서 RxSwift가 사용됩니다. 하지만 apple에서 이를 대체할 framework인 Combine을 배포하였습니다. 이를 SwiftUI와 사용하게 되면 효율적인 구조와 비동기처리를 할 수 있다고 합니다.
-- 지금까지 약 10년간 UIKit이 이용되어 왔고 SwiftUI는 아직 안전성이 검증이 되어있지 않습니다. 하지만 Performance, 가독성 등 장점이 뚜렷하고, 무엇보다 apple에서 밀고 있기 때문에 2~3년안에 major는 swiftUI로 바뀔것입니다. 따라서 SwiftUI를 이용하기로 했습니다.
+- 지금까지 약 10년간 UIKit이 이용되어 왔고 SwiftUI는 아직 안전성이 검증이 되어있지 않습니다. 하지만 Performance, 가독성 등 장점이 뚜렷하고, 무엇보다 Apple에서 밀고 있기 때문에 2~3년안에 주류는 SwiftUI로 바뀔것입니다. 따라서 SwiftUI를 이용하기로 했습니다.
