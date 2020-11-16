@@ -1,0 +1,1 @@
+ⓒ 2020. Project01-C-User-Event-Collector [[J028_김도균](https://github.com/thesulks), [J089_박지홍](https://github.com/hongzzi), [J139_이상경](https://github.com/sang-gyeong), [S059_최광현](https://github.com/nrurnru), [S060_최동규](https://github.com/ChoiDongKyu96)] all rights reserved.
