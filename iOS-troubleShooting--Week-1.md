@@ -35,4 +35,4 @@ excluded:
   - Xcode 설정과 맞지 않아 disable하였습니다.
 
 - identifier_name
-  - 변수명 3글자 이상만 허용하기 때문에 않아.
+  - 변수명 3글자 이상만 허용하기 때문에 disable하였습니다.
