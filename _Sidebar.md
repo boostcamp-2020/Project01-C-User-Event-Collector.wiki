@@ -107,6 +107,5 @@
 - [CoreData](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/CoreData)
 - [SwiftUI](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/SwiftUI)
 - [Combine](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Combine)
-
   </details>
 
