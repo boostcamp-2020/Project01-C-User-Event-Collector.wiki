@@ -5,6 +5,10 @@
 - [Issue Management](#issue-management)
 - [CI Tool](#ci-tool)
 - [Wiki](#wiki)
+- [Daily Scrum](#daily-scrum)
+- [Sprint Planning Meeting](#splint-planning-meeting)
+- [Weekly Review](#weekly-review)
+- [What about Weekend?](#what-about-weekend)
 
 <br>
 
@@ -62,7 +66,7 @@
 
 <br>
 
-### 데일리 스크럼 🏃‍♀️(매일!)
+#### Daily Scrum
 * 했던일, 할 일, 당면한 이슈 공유
     * 스크럼 마스터🕵️‍♀️는 팀원들이 당면한 이슈를 파악하고 해결에 집중
 * 마일스톤 체크 및 진행사항 파악 
@@ -71,7 +75,8 @@
 
 <br>
 
-### 스프린트 계획 회의 🏃‍♂️(매주 월요일)
+#### Sprint Planning Meeting
+* 매주 월요일 오전에 진행됩니다.
 * 매주 스크럼 마스터를 정합니다.
 (🕵️‍♀️ : 스크럼 진행, Projects 및 Issue관리, 스크럼 기록)
 * 기획서를 바탕으로 작업의 단위를 페이지별로 분리하여 BACKLOG를 작성합니다.
@@ -83,7 +88,7 @@
 
 <br>
 
-### 팀 회고 👨‍👩‍👧‍👧    
+#### Weekly Review 
 - 스크럼 마스터🕵️‍♀️가 진행합니다.    
 - 스크럼 방법, 프로세스에 대한 개선점에 대해 논의합니다.    
 - 1시간 내로 끝내는 것을 목표로 합니다.    
@@ -95,7 +100,7 @@
 
 <br>
 
-### What about Weekend?
+#### What about Weekend
 - 주말엔 반드시 개발하지 않아도 OK. 충분히 휴식을 취합시다.🛌    
 - 단 버그수정, 리팩토링과 같은 작업은 권장합니다. (필수는 아님!)    
 - 한주동안 알게된 기술들을 정리해서 WIKI에 작성해도 GOOD👍    
