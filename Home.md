@@ -7,9 +7,9 @@
 |                                                              |                                                              |                                                              |                                                              |                                                              |
 
 ## 🤙 그라운드 룰 및 코딩컨벤션
-- [common]()
-- [Web]()
-- [iOS]()
+- [📐 common](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Common-Ground-Rule)
+- [🕸 Web](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Web-Ground-Rule)
+- [🍎 iOS](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/iOS-Ground-Rule)
 
 ## 📚 Backlog
 - [🕸 Web]()
