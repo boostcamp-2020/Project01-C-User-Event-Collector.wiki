@@ -54,17 +54,11 @@
     <summary>🌄 Frontend</summary>
 
 
-- [Nginx](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Nginx)
-- [Jenkins&Webhook 403](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Jenkins-&-GitHub-Webhook-:-403-No-valid-crumb-was-included-in-the-request)
-
 </details>
 
 <details>
     <summary>⚙️ Backend</summary>
 
-
-- [docker](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Docker-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C)
-- [sequelize-transaction](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/sequelize-transaction)
   </details>
 
 <details>
