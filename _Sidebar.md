@@ -17,6 +17,8 @@
 - [Week 1](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-1)
 - [Week 2](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-2)
 - [Week 3](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-3)
+- [Week 4](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-4)
+- [Week 5](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-5)
   </details>
 
 <details>
