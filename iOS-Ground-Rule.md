@@ -13,7 +13,7 @@
 
 ![image](https://user-images.githubusercontent.com/54564170/97618704-b4f4ee80-1a62-11eb-97a9-055c79937529.png)
 
--  [Product Backlog](https://docs.google.com/spreadsheets/d/1nHaWfc6L76ExPOzucZ9sz-Z_KuWyQwXqRNDMxV8uEzo/edit#gid=1386834576)를 작성하고 이슈를 생성합니다.
+-  [Product Backlog](https://docs.google.com/spreadsheets/d/18gTetcCWN4vcQRitDkE8Q1NUq1lEKIH1c_oXB7DhUqg/edit#gid=2059341625)를 작성하고 이슈를 생성합니다.
 - 이슈에는 Project를 등록합니다.(Pull Request에는 Project를 등록하지 않습니다.)
 
 
