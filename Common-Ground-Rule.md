@@ -6,7 +6,7 @@
 - [CI Tool](#ci-tool)
 - [Wiki](#wiki)
 - [Daily Scrum](#daily-scrum)
-- [Sprint Planning Meeting](#splint-planning-meeting)
+- [Sprint Planning Meeting](#sprint-planning-meeting)
 - [Weekly Review](#weekly-review)
 - [What about Weekend?](#what-about-weekend)
 
