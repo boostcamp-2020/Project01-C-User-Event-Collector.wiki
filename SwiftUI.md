@@ -8,3 +8,4 @@ ToDo
   - [해킹스위프트](https://www.hackingwithswift.com/articles/221/whats-new-in-swiftui-for-ios-14)를 참고하면 SwiftUI 2.0부터는 CollectionView를 대체할 Grid 등 여러가지가 나왔지만 아직  CompositionalLayout를 대체할 수 없다 -> Grid를 조합 vs UIKit을 같이 쓰는거도 고려
 - 뷰에서 일어나는 이벤트를 어떤식으로 처리해야 하는가
 - 배포할때는 preview 코드를 지워야 하는가
+- 순수 SwiftUI로 모든 뷰를 구성하기 위해선 타겟이 iOS 14.0이상으로 해야함
