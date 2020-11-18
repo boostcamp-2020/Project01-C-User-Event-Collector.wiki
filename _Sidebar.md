@@ -109,3 +109,4 @@
 - [Combine](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Combine)
   </details>
 
+- [Web Interaction by Figma](https://www.figma.com/file/aftSDuA67qyAQcN1VREVHE/Project01-C-Vibe?node-id=8%3A23)
