@@ -2,6 +2,7 @@ ToDo
 - 사용하는 이유는 무엇인가
 - AutoLayout을 무엇으로 대체할 수 있는가
 - StoryBoard와 비교하여 전체적인 구조는 어떻게 바뀌어야하는가
-- 한 스크롤뷰안에 여러유형의 레이아웃이 있을 때 UIKit의 compositionalLayout을 대체할 수 있는가
+- 한 스크롤뷰안에 여러유형의 레이아웃이 있을 때 UIKit의 CompositionalLayout을 대체할 수 있는가
+    - https://www.hackingwithswift.com/articles/221/whats-new-in-swiftui-for-ios-14를 참고하면 SwiftUI 2.0부터는 CollectionView를 대체할 Grid 등 여러가지가 나왔지만 아직  CompositionalLayout를 대체할 수 없다 -> UIKit을 같이 쓰는거도 고려
 - 뷰에서 일어나는 이벤트를 어떤식으로 처리해야 하는가
 - 배포할때는 preview 코드를 지워야 하는가
