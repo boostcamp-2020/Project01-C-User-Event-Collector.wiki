@@ -1,7 +1,7 @@
 ## 사용자 이벤트 수집기 C팀 Wiki Home
 **🌾이벤트 줍는 사람들🌾** Wiki에 오신것을 환영합니다🙋‍♂️🙋‍♀️
 
-<img width="400" src="https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Fcfile%2Ftistory%2F2238DC33573575041F"/>
+<img width="350" src="https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Fcfile%2Ftistory%2F2238DC33573575041F"/>
 
 
 ## 🚢 Members
