@@ -104,9 +104,14 @@
 <details>
     <summary>🕹 기술 공유</summary>
 
-- [CoreData](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/CoreData)
-- [SwiftUI](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/SwiftUI)
-- [Combine](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Combine)
+- [🍎 CoreData](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/CoreData)
+- [🍎 SwiftUI](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/SwiftUI)
+- [🍎 Combine](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Combine)
+- [🕸 리액트 디자인 패턴](리액트_디자인_패턴)
+- [🕸 렌더링 최적화](렌더링_최적화)
+- [🕸 NextJs](NextJs)
+- [🕸 쓰로틀링과 디바운싱](쓰로틀링과_디바운싱)
+
   </details>
 
 [🕸 Web Interaction by Figma](https://www.figma.com/file/aftSDuA67qyAQcN1VREVHE/Project01-C-Vibe?node-id=8%3A23)
