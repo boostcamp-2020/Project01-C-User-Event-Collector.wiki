@@ -107,10 +107,10 @@
 - [🍎 CoreData](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/CoreData)
 - [🍎 SwiftUI](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/SwiftUI)
 - [🍎 Combine](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Combine)
-- [🕸 리액트 디자인 패턴](리액트_디자인_패턴)
 - [🕸 CSR과 SSR](CSR_SSR)
-- [🕸 useMemo, useCallback](렌더링_최적화)
 - [🕸 NextJs](NextJs)
+- [🕸 리액트 디자인 패턴](리액트_디자인_패턴)
+- [🕸 useMemo, useCallback](렌더링_최적화)
 - [🕸 쓰로틀링과 디바운싱](쓰로틀링과_디바운싱)
 
   </details>
