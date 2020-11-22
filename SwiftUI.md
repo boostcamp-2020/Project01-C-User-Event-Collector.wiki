@@ -8,5 +8,6 @@ ToDo
   - [해킹스위프트](https://www.hackingwithswift.com/articles/221/whats-new-in-swiftui-for-ios-14)를 참고하면 SwiftUI 2.0부터는 CollectionView를 대체할 Grid 등 여러가지가 나왔지만 아직  CompositionalLayout를 대체할 수 없다 -> Grid를 조합 vs UIKit을 같이 쓰는거도 고려
 - 뷰에서 일어나는 이벤트를 어떤식으로 처리해야 하는가
 - 배포할때는 preview 코드를 지워야 하는가
+  - 릴리즈 모드에서는 자동으로 프리뷰 관련 코드가 무시된다고 함
 - 순수 SwiftUI로 모든 뷰를 구성하기 위해선 타겟이 iOS 14.0이상으로 해야함
 - some은 무엇인가?  Opaque Type이다. reverse generic Type라고도 불리우며, 호출된 코드가 호출한 코드의 타입을 결정, 자세한 타입과 구현에 대한 정보를 유저에게 숨기고, 특정 프로토콜을 따르는 API인걸 전달하고 싶을때 사용, 반환값은 무조건 구체 타입임을 강제함. 동일 함수에 대한 모든 호출이 같은 타입 반환을 보장함. https://medium.com/@PhiJay/whats-this-some-in-swiftui-34e2c126d4c4
