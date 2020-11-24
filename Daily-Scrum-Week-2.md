@@ -67,9 +67,12 @@
 
 ## J089_박지홍
 #### 어제 한 일
-
+- next study (dataFetch (isomorphic-unfetch, getStaticProps/getServerSideProps )에 대하여)
+- 회식!!
+   - 부추삼겹살 😄 
+   - 지금, 보고싶다 심술 🍸 
 #### 오늘 할 일
-
+- project 설정
 
 ## J139_이상경
 #### 어제 한 일
