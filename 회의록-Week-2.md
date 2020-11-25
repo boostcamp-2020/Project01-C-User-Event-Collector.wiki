@@ -3,19 +3,18 @@
 ### TODO
 
 * 환경설정 관련
-	- [ ] Sequelize typescript 적용 방법 스터디
+	- [ ] TypeORM 사용법 스터디
 	- [x] ESlint 저장시 적용 안되는 이슈
 	- [x] Next.js에서 import image 안되는 이슈
 		build 단계에서 안들어감. next.config.js를 다뤄야하지 않을까요? -> 이미지 파일 자체의 오류였음..ㅎㅎㅎ
 	- [ ] 클라우드 환경설정
-	- [ ] 자동배포
+	- [ ] CI/CD (Github Action)
 * Backend
-	- [ ] Server 설정 (포트, 바디 파서 등 기타 설정)
-	- [ ] MVC 프로젝트 구조 잡기
+	- [x] Server 설정 (포트, 바디 파서 등 기타 설정)
+	- [x] MVC 프로젝트 구조 잡기
 	- [ ] sample route, api 만들기
 	- [ ] api test 작성 (jest)
-
-	- [ ] sequelize model 작성
+	- [ ] TypeORM model 작성
 	- [ ] naver Oauth 연결
 * Frontend
 	- [ ] 레이아웃 (_app.ts 이용해서) 생성
