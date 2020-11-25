@@ -113,6 +113,7 @@
 - [🕸 useMemo, useCallback](렌더링_최적화)
 - [🕸 쓰로틀링과 디바운싱](쓰로틀링과_디바운싱)
 - [🕸 React, Express에 TypeScript 적용하기](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/React,-Express%EC%97%90-TypeScript-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [🕸 Eslint, Prettier 적용하기]
 
   </details>
 
