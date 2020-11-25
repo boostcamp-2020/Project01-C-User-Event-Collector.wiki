@@ -42,10 +42,14 @@ module.exports = {
 
 
 ### vscode에서 eslint설치, 자동수정 기능
-vscode 편집기의 확장 프로그램으로 ESLint를 설치한다.
-프로젝트의 최상위 폴더에 .vscode 라는 폴더를 만든다. 마찬가지로 package.json, .eslintrc.js, 파일과 같은 경로상에 만들면 된다.
-생성한 .vscode 폴더에 settings.json 라는 파일을 만든다.
-생성한 settings.json 파일에 다음과 같이 작성하고 저장한다.
+
+vscode 편집기의 확장 프로그램으로 ESLint를 설치한다.     
+프로젝트의 최상위 폴더에 .vscode 라는 폴더를 만든다. 마찬가지로 package.json, .eslintrc.js, 파일과 같은 경로상에 만들면 된다.     
+생성한 .vscode 폴더에 settings.json 라는 파일을 만든다.     
+생성한 settings.json 파일에 다음과 같이 작성하고 저장한다.  
+   
+<br>
+
 ```
 {
   "editor.codeActionsOnSave": {
