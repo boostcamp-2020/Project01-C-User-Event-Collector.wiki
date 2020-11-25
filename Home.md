@@ -29,7 +29,7 @@
 | ⏳ 주차 | 🔴 일 | 월 | 화 | 수 | 목 | 금 | 🔵 토 | 회고 | 
 | -------- | --- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | --- | --- |
 | `WEEK 1` | 🔴 15|[16](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-Week-1)|[17](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-1#1117화) | [18](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-1#1118수) | [19](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-1#1119목) | [20](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-1#1120금) | 🔵 21 | [1주차 그룹회고](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-Week-1)  |
-| `WEEK 2` | 🔴 22 | [23](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-2)|24 | 25 | 26 | 27 |🔵 28  | 2주차  |
+| `WEEK 2` | 🔴 22 | [23](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-2)|[24](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Daily-Scrum-Week-2) | 25 | 26 | 27 |🔵 28  | 2주차  |
 | `WEEK 3` | 🔴 29 |30 | 1| 2 |  3|4  | 🔵 5| 3주차  |
 | `WEEK 4` | 🔴 6| 7|8 | 9 |  10| 11 |  🔵 12| 4주차  |
 | `WEEK 5` |  🔴 13|14 | 15| 16 | 17 |18  | 🔵 19 | 5주차  |
