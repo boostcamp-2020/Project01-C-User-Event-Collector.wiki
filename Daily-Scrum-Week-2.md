@@ -2,9 +2,13 @@
 
 ## J028_김도균
 #### 어제 한 일
+- next.js 튜토리얼 읽기 (~Data fetching)
+- TypeScript 공부 (~타입 모듈화)
 
 #### 오늘 할 일
-
+- TypeORM으로 데이터베이스 테이블 생성
+- TypeScript 핸드북 훑어보기
+- next.js 튜토리얼 마저 읽기
 
 ## J089_박지홍
 #### 어제 한 일
