@@ -63,5 +63,6 @@ DM: 엔터프라이즈 급 애플리케이션에 적절(확장성)
 
 ## Reference
 
-1. https://en.wikipedia.org/wiki/Active_record_pattern
-2. https://en.wikipedia.org/wiki/Data_mapper_pattern
+1. https://typeorm.io/#/active-record-data-mapper
+2. https://en.wikipedia.org/wiki/Active_record_pattern
+3. https://en.wikipedia.org/wiki/Data_mapper_pattern
