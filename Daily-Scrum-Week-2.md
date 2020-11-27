@@ -1,39 +1,98 @@
+## 11/27(금)
+
+## J028_김도균
+#### 어제 한 일
+- TypeORM으로 데이터베이스 테이블 생성
+
+#### 오늘 할 일
+- 차트 같은 것들 DB에서 어떻게 표현되는지 찾아보기
+- next.js 튜토리얼 마저 읽기
+- Side bar, play bar
+
+## J089_박지홍
+#### 어제 한 일
+- TypeORM으로 데이터베이스 테이블 생성
+
+#### 오늘 할 일
+- typeORM operation동작 확인
+- Side bar, play bar UI 컴포넌트 작성
+- 메타데이터 넣을 수 있는 부분 생각하기
+
+## J139_이상경
+#### 어제 한 일
+- Github Action 사용하여 CI 테스트
+- TypeORM으로 데이터베이스 테이블 생성
+
+#### 오늘 할 일
+- typeORM, NextJs 공식문서로 공부하기
+- side bar, play bar UI 컴포넌트 작성
+
+## S059_최광현
+#### 어제 한 일
+- SwiftUI 학습
+- 코드 리뷰
+- iOS 멘토 미팅
+
+#### 오늘 할 일
+- 데모 준비
+- SwiftUI 학습
+
+## S60_최동규
+#### 어제 한 일
+- iOS 멘토링
+- 코드 리팩토링
+#### 오늘 할 일
+- SwfitUI 클린 아키텍쳐 공부
+- Combine, CoreData 공부
+
+---
+
 ## 11/26(목)
 
 ## J028_김도균
 #### 어제 한 일
+- GitHub Action 설정
 - next.js 튜토리얼 읽기 (~Data fetching)
 - TypeScript 공부 (~타입 모듈화)
 
 #### 오늘 할 일
 - TypeORM으로 데이터베이스 테이블 생성
-- TypeScript 핸드북 훑어보기
-- next.js 튜토리얼 마저 읽기
 
 ## J089_박지홍
 #### 어제 한 일
+- git action 설정
+- 프로젝트 구조, 설정
 
 #### 오늘 할 일
+- TypeORM으로 데이터베이스 테이블 생성
 
 ## J139_이상경
 #### 어제 한 일
+- NextJs+Typescript 개발 환경 설정
+- TypeScript 공부
 
 #### 오늘 할 일
-
+- TypeORM으로 데이터베이스 테이블 생성
+- Github Action 사용하기
 
 ## S059_최광현
 #### 어제 한 일
+- 홈 탭 UI 구현
+- 코드 리뷰
 
 #### 오늘 할 일
-
+- SwiftUI 학습
+- 코드 리뷰
+- iOS 멘토 미팅
 
 ## S60_최동규
 #### 어제 한 일
-- 홈 뷰 구현
+- 아티스트 섹션 UI 구현
 #### 오늘 할 일
-- SwfitUI 클린 아키텍쳐 공부
-
+- iOS 멘토링
+- 데이터스트림 이해
 ---
+
 
 ## 11/25(수)
 
