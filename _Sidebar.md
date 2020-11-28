@@ -107,6 +107,7 @@
 - [🍎 CoreData](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/CoreData)
 - [🍎 SwiftUI](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/SwiftUI)
 - [🍎 Combine](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Combine)
+- [🍎 Clean Architecture for SwiftUI](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/CleanArchitectureforSwiftUI)
 - [🕸 CSR과 SSR](CSR_SSR)
 - [🕸 NextJs](NextJs)
 - [🕸 리액트 디자인 패턴](리액트_디자인_패턴)
