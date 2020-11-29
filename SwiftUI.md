@@ -30,4 +30,4 @@ Tools
 
 데이터 흐름이 UIKit과 많이 다르지만,잘 이해하면 훨씬 효율적이고 간편함
 
-propertyWrapper를 이해해야 SwiftUI's state를 이해할 수 있다.
+propertyWrapper를 이해해야 SwiftUI's state를 이해할 수 있다. (projectedValue, 바인딩시 $기호가 붙는 이유)
