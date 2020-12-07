@@ -115,7 +115,7 @@
 - [🕸 React, Express에 TypeScript 적용하기](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/React,-Express%EC%97%90-TypeScript-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [🕸 Eslint, Prettier 적용하기](Eslint_Prettier_적용하기)
 - [🕸 TypeORM](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/TypeORM)
-
+- [🕸 FE 최적화](FE_최적화)
   </details>
 
 [🕸 Web Interaction by Figma](https://www.figma.com/file/aftSDuA67qyAQcN1VREVHE/Project01-C-Vibe?node-id=8%3A23)
