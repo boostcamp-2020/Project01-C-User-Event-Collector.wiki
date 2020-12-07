@@ -59,15 +59,14 @@
 ### TroubleShooting
 
 <details>
-    <summary>🌄 Frontend</summary>
+    <summary>🕸 WEB</summary>
 
+- [NextJs with styled-components](NextJs_with_styled_components)
+- [TypeScript](TypeScript)
+- [이벤트 로깅](이벤트_로깅)
+- [빌드 오류](빌드_오류)
 
 </details>
-
-<details>
-    <summary>⚙️ Backend</summary>
-
-  </details>
 
 <details>
     <summary>🍎 iOS</summary>
