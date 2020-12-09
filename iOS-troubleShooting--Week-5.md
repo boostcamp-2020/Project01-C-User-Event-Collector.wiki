@@ -1,1 +1,1 @@
-<a href>http://naver.com</a>
+<a href>minivibe://naver.com</a>
