@@ -70,11 +70,7 @@
     <summary>🍎 iOS</summary>
 
 
-- [Week 1](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/iOS-troubleShooting--Week-1)
-- [Week 2](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/iOS-troubleShooting--Week-2)
-- [Week 3](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/iOS-troubleShooting--Week-3)
-- [Week 4](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/iOS-troubleShooting--Week-4)
-- [Week 5](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/iOS-troubleShooting--Week-5)
+- [성장한 과정들](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/iOS-troubleShooting--Week-1)
   </details>
 
 ---------------------------------------
