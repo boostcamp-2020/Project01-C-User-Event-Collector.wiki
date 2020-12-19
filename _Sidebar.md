@@ -60,11 +60,10 @@
 
 <details>
     <summary>🕸 WEB</summary>
-
+- [이벤트 로깅 - 프로젝트에 적용하기 까지](이벤트_로깅)
 - [NextJs with styled-components](NextJs_with_styled_components)
-- [TypeScript](TypeScript)
-- [이벤트 로깅](이벤트_로깅)
-- [빌드 오류](빌드_오류)
+- [NextJs로 토큰 주고받기](nextjs_token)
+- [렌더링 이슈](렌더링_이슈)
 
 </details>
 
@@ -110,12 +109,12 @@
 - [🍎 Clean Architecture for SwiftUI](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/CleanArchitectureforSwiftUI)
 - [🕸 CSR과 SSR](CSR_SSR)
 - [🕸 NextJs](NextJs)
-- [🕸 리액트 디자인 패턴](리액트_디자인_패턴)
 - [🕸 쓰로틀링과 디바운싱](쓰로틀링과_디바운싱)
 - [🕸 React, Express에 TypeScript 적용하기](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/React,-Express%EC%97%90-TypeScript-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [🕸 Eslint, Prettier 적용하기](Eslint_Prettier_적용하기)
 - [🕸 TypeORM](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/TypeORM)
-- [🕸 프론트엔드 최적화](FE_최적화)
+- [🕸 FE 최적화](FE_최적화)
+- [🕸 수상할 정도로 편리한 useSWR](useSWR)
   </details>
 
 [🕸 Web Interaction by Figma](https://www.figma.com/file/aftSDuA67qyAQcN1VREVHE/Project01-C-Vibe?node-id=8%3A23)
