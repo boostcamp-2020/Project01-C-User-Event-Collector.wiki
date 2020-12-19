@@ -97,7 +97,8 @@
     <summary>📄 API 문서</summary>
 
 
-- [API 문서](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/API-Documentation)
+- [API 명세서](https://hackmd.io/@o3ThYasTT3SFNY7OBMQIaA/BJyEZY7jw)
+- [ER 다이어그램](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/ER_%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
   </details>
 
 <details>
