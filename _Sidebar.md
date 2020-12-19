@@ -59,10 +59,9 @@
 
 <details>
     <summary>🕸 WEB</summary>
-- [이벤트 로깅 - 프로젝트에 적용하기 까지](이벤트_로깅)
-- [NextJs with styled-components](NextJs_with_styled_components)
-- [NextJs로 토큰 주고받기](nextjs_token)
-- [렌더링 이슈](렌더링_이슈)
+
+
+- [성장한 과정들](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki)
 
 </details>
 
