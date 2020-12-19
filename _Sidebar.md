@@ -110,12 +110,11 @@
 - [🕸 CSR과 SSR](CSR_SSR)
 - [🕸 NextJs](NextJs)
 - [🕸 리액트 디자인 패턴](리액트_디자인_패턴)
-- [🕸 useMemo, useCallback](렌더링_최적화)
 - [🕸 쓰로틀링과 디바운싱](쓰로틀링과_디바운싱)
 - [🕸 React, Express에 TypeScript 적용하기](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/React,-Express%EC%97%90-TypeScript-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [🕸 Eslint, Prettier 적용하기](Eslint_Prettier_적용하기)
 - [🕸 TypeORM](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/TypeORM)
-- [🕸 FE 최적화](FE_최적화)
+- [🕸 프론트엔드 최적화](FE_최적화)
   </details>
 
 [🕸 Web Interaction by Figma](https://www.figma.com/file/aftSDuA67qyAQcN1VREVHE/Project01-C-Vibe?node-id=8%3A23)
