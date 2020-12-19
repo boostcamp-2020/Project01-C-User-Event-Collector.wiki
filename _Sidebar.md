@@ -51,7 +51,6 @@
 - [Week 2](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Peer-Session-Week-2)
 - [Week 3](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Peer-Session-Week-3)
 - [Week 4](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Peer-Session-Week-4)
-- [Week 5](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Peer-Session-Week-5)
   </details>
 
 ---------------------------------------
