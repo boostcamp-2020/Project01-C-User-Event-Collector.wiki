@@ -92,3 +92,7 @@ extension View {
 
 ## 회전 인식
 화면이 회전했을때 뷰가 다시 그려지는 줄 알았는데 그렇지 않아서, UIScreen.main.bound가 적용되지 않았습니다. 이에 따라 GeometryReader를 적용해 이 문제를 해결했습니다.
+
+## 아이패드 호환
+LazyVGrid에서 adaptive를 적용하면 자동으로 화면 크기에 맞춰서 셀들이 생성됩니다. 하지만, MiniVibe앱의 UI는 VerticalScroll안에 HorizontalScroll이 있는 구조여서 
+LazyVgrid의 adaptive를 적용할 수 없었습니다. 따라서 셀 크기를 계산하여 적용시켜줬습니다.
