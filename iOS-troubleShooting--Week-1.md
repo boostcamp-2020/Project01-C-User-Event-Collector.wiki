@@ -41,6 +41,7 @@ extension View {
 기본적으로 시뮬레이터로 iPhone 11 pro를 표준으로 잡고 UI 개발을 시작했습니다. 그러나 개발 동안 사용하던 실기기는 iPhone SE였는데 극단적으로 차이가 있어서 UIScreen.main.bound를 이용하여 최대한 기기 간 동일한 화면을 표시할 수 있도록 했습니다. GeometryReader 또한 고려해 봤으나 속성을 사용할 최하위 뷰까지 전달하는 과정이 가독성이 떨어져 사용하지 않았습니다. 다만 화면 회전 시에 orientation을 감지하여 이미지의 크기를 지정하던 도중 UIScreen.main.bound가 잘 동작하지 않았고 GeometryReader가 더 좋은 방법이라고 생각하여서 사용하게 되었습니다.
 
 ## TabView 버그
+![ezgif-3-240d1a4465c4](https://user-images.githubusercontent.com/53948757/102708366-f62cb080-42e5-11eb-98f5-4236b5e32c44.gif)
 
 앱 내에서 사용되는 스크롤 뷰의 페이징을 구현하기 위해 UIScroll의 속성을 불러와 사용하였으나, 앱 전체의 스크롤 뷰가 페이징이 되었습니다.
 
