@@ -61,7 +61,7 @@
     <summary>🕸 WEB</summary>
 
 
-- [성장한 과정들](이벤트_로그_정의)
+- [성장한 과정들](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91%EA%B8%B0%EB%A5%BC-%ED%96%A5%ED%95%9C-%EC%97%AC%EC%A0%95)
 
 </details>
 
