@@ -71,6 +71,7 @@
 
 - [성장한 과정들](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/iOS-troubleShooting--Week-1)
   </details>
+- [Data Fetch시점 고려하기](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Data-Fetch-%EC%8B%9C%EC%A0%90-%EA%B3%A0%EB%A0%A4%ED%95%98%EA%B8%B0)
 
 ---------------------------------------
 
