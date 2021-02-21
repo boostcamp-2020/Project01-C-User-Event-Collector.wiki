@@ -61,7 +61,7 @@
     <summary>🕸 WEB</summary>
 
 
-- [성장한 과정들](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91%EA%B8%B0%EB%A5%BC-%ED%96%A5%ED%95%9C-%EC%97%AC%EC%A0%95)
+- [이벤트 로그 수집기를 향한 여정](https://www.notion.so/721c8e04a0db4d63bdbe380dea50b906)
 - [Data Fetch시점 고려하기](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/Data-Fetch-%EC%8B%9C%EC%A0%90-%EA%B3%A0%EB%A0%A4%ED%95%98%EA%B8%B0)
 - [최적화 고군분투기](https://github.com/boostcamp-2020/Project01-C-User-Event-Collector/wiki/%EC%B5%9C%EC%A0%81%ED%99%94-%EA%B3%A0%EA%B5%B0%EB%B6%84%ED%88%AC%EA%B8%B0)
 
